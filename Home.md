@@ -1,10 +1,8 @@
-
----
-
 # Alt Checker Bot Wiki
 
 ## Table of Contents
 - [Overview](#overview)
+- [Usage](#usage)
 - [Commands](#commands)
   - [/altcheck](#altcheck-username)
   - [/requestchange](#requestchange-username-render_type)
@@ -18,6 +16,9 @@
 
 ## Overview
 Alt Checker Bot is a Discord bot that helps identify alternate accounts in Minecraft by using UUIDs and providing information about FKDR (Final Kill/Death Ratio) and related statistics.
+
+## Usage
+You can add Alt Checker to your Discord server [here](https://discord.com/oauth2/authorize?client_id=1350950336688422983).
 
 ## Commands
 ### /altcheck <username>
@@ -74,7 +75,7 @@ By using the Alt Checker Bot, you agree to the following Terms of Service:
 
 Alt Checker Bot respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and protect your data.
 
-1. **Information We Collect**: 
+1. **Information We Collect**:
    - Minecraft usernames and UUIDs.
    - Skin render data requested by users.
 
@@ -86,13 +87,13 @@ Alt Checker Bot respects your privacy and is committed to protecting your person
 3. **Data Sharing**:
    - We do not share your personal data with third parties except when required by law or for the purpose of processing skin renders through [Lunar Eclipse Studio](https://docs.lunareclipse.studio/).
 
-4. **Data Security**: 
+4. **Data Security**:
    - We take reasonable precautions to protect your data but cannot guarantee its absolute security.
 
-5. **Your Rights**: 
-   - You have the right to request access to your data, request corrections, or request deletion of your personal information. 
+5. **Your Rights**:
+   - You have the right to request access to your data, request corrections, or request deletion of your personal information.
 
-6. **Changes to the Privacy Policy**: 
+6. **Changes to the Privacy Policy**:
    - We may update this Privacy Policy from time to time. All updates will be posted here. Please review it periodically to stay informed about how we are protecting your data.
 
 ---
