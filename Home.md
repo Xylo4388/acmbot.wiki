@@ -35,7 +35,7 @@ Suggest features or improvements for the bot to the developers.
 Changes a user's skin render type. The render_type must be one of the allowed types listed under /requestchange.
 
 ## Output
-![](https://cdn.discordapp.com/attachments/1351712600102273091/1352075807090278432/image.png?ex=67dcb238&is=67db60b8&hm=2651adef66498b18bfd51eadee116e84a8f64a34af6fd52558b5a01b9caf30b8&)
+![](https://cdn.discordapp.com/attachments/1352113540843966494/1352113553443782718/image.png?ex=67dcd560&is=67db83e0&hm=cbb180354250432bc7c22b7ef6c2460f19a31fcdc5548f986f3de22cf2ef79a8&)
 
 ## Errors
 Here are some common errors you may encounter when using the Alt Checker Bot:
