@@ -1,3 +1,6 @@
+
+---
+
 # Alt Checker Bot Wiki
 
 ## Table of Contents
@@ -8,6 +11,7 @@
   - [/suggest](#suggest-suggestion)
   - [/setrender](#setrender-username-render_type)
 - [Output](#output)
+- [Errors](#errors)
 - [Contact](#contact)
 - [Terms of Service](#terms-of-service)
 - [Privacy Policy](#privacy-policy)
@@ -32,8 +36,17 @@ Changes a user's skin render type. The render_type must be one of the allowed ty
 ## Output
 ![](https://cdn.discordapp.com/attachments/1351712600102273091/1352075807090278432/image.png?ex=67dcb238&is=67db60b8&hm=2651adef66498b18bfd51eadee116e84a8f64a34af6fd52558b5a01b9caf30b8&)
 
+## Errors
+Here are some common errors you may encounter when using the Alt Checker Bot:
+
+- **"N/A FKDR"**: This error indicates a problem with retrieving the FKDR (Final Kill/Death Ratio) for the requested account. This usually happens due to an issue with the API request. Error code **429** is returned, meaning there have been too many requests made in a short amount of time. You can try again later to resolve this issue.
+
+If you encounter any other errors, please refer to the [Contact](#contact) section for support.
+
 ## Contact
 For any questions, feedback, or support, please contact the bot developers.
+
+[Discord](https://discord.com/users/569334038326804490)
 
 ---
 
