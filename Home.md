@@ -4,38 +4,129 @@
 - [Overview](#overview)
 - [Usage](#usage)
 - [Commands](#commands)
-  - [/altcheck](#altcheck-)
-  - [/requestchange](#requestchange--render_type)
-  - [/suggest](#suggest-)
-  - [/setrender](#setrender--render_type-dev-only)
+  - [Alt Detection & Stats](#-alt-detection--stats)
+    - [/altcheck](#altcheck-)
+    - [/bedwars](#bedwars-)
+    - [/leaderboard](#leaderboard-timeframe-mode)
+  - [Render Settings](#-render-settings)
+    - [/setrender](#setrender-username-render_type-admin-only)
+    - [/requestchange](#requestchange-username-render_type)
+  - [Server Management](#-server-management)
+    - [/announce](#announce-channel-title-message-admin-only)
+    - [/poll](#poll-question-option1-option2-option3-option4)
+    - [/clear](#clear-amount-channel-mod-only)
+  - [Community](#-community)
+    - [/suggest](#suggest-suggestion)
+    - [/discord](#discord)
+  - [Utility](#-utility)
+    - [/ping](#ping)
+    - [/help](#help-command)
+    - [/info](#info)
 - [Output](#output)
 - [Errors](#errors)
 - [Contact](#contact)
+- [Credits](#credits)
 - [Terms of Service](#terms-of-service)
 - [Privacy Policy](#privacy-policy)
 
 ## Overview
-Alt Checker Bot is a Discord bot that helps identify alternate accounts in Minecraft by using UUIDs and providing information about FKDR (Final Kill/Death Ratio) and related statistics.
+Alt Checker Bot is a powerful Minecraft utility bot featuring Bedwars statistics, alt detection, and server management tools. The bot leverages multiple APIs to provide comprehensive player information and statistics.
+
+**Key Features:**
+• Alt Detection System
+• Bedwars Statistics & Leaderboards
+• Server Management Tools
+• Community Features
 
 ## Usage
 You can add Alt Checker to your Discord server [here](https://discord.com/oauth2/authorize?client_id=1350950336688422983).
 
 ## Commands
-### /altcheck <username>
-Checks for alternate accounts associated with the given Minecraft username and provides relevant stats.
 
-### /requestchange <username> <render_type>
-Request a skin render change from [Lunar Eclipse Studio](https://docs.lunareclipse.studio/). The render_type must match one of the following:
-- default, marching, walking, crouching, crossed, criss_cross, ultimate, isometric, head, custom, cheering, relaxing, trudging, cowering, pointing, lunging, dungeons, facepalm, sleeping, dead, archer, kicking, mojavatar, reading, high_ground, clown
+## Commands
 
-### /suggest <suggestion>
-Suggest features or improvements for the bot to the developers.
+### 🔍 Alt Detection & Stats
+#### /altcheck <username>
+Checks for alternate accounts associated with the given Minecraft username and provides:
+- UUID and NameMC profile link
+- FKDR (Final Kill/Death Ratio)
+- Urchin Tags for cheat detection
+- Similar usernames with change dates
+- List of potential alt accounts with their FKDR and tags
 
-### /setrender <username> <render_type> (Dev Only)
-Changes a user's skin render type. The render_type must be one of the allowed types listed under /requestchange.
+#### /bedwars <username>
+Displays detailed Bedwars statistics including:
+- Win/Loss ratio and counts
+- Final K/D ratio and counts
+- Bed Break/Loss ratio and counts
+- Regular K/D ratio and counts
+- Star level
+
+#### /leaderboard [timeframe] [mode]
+View Bedwars leaderboard statistics
+- Timeframe options: Daily, Weekly, Lifetime
+- Mode options: Beds, Final Kills, Wins
+- Displays visual leaderboard with player rankings
+
+### ⚙️ Render Settings
+#### /setrender <username> <render_type> (Admin Only)
+Set a player's skin render type. See [Lunar Eclipse Studio](https://docs.lunareclipse.studio/) for available render types.
+
+#### /requestchange <username> <render_type>
+Request a change to your player model rendering. See [Lunar Eclipse Studio](https://docs.lunareclipse.studio/) for available render types.
+
+### 🖥️ Server Management
+#### /announce <channel> <title> <message> (Admin Only)
+Create formatted announcements in specified channels with:
+- Custom title and message
+- Embedded format with footer attribution
+- Administrator permission required
+
+#### /poll <question> <option1> <option2> [option3] [option4]
+Create interactive polls with:
+- Custom question
+- 2-4 options
+- Automatic reaction options
+- Results tracking
+
+#### /clear <amount> [channel] (Mod Only)
+Clear messages in a channel:
+- Delete 1-100 messages
+- Optional channel specification
+- Requires manage messages permission
+
+### 👥 Community
+#### /suggest <suggestion>
+Submit suggestions for the bot:
+- Suggestions are sent to a dedicated channel
+- Includes user attribution and origin
+- Tracked for review
+
+#### /discord
+Get an invite link to the official Discord server:
+- Interactive button for instant join
+- Embedded format with server information
+
+### 🛠️ Utility
+#### /ping
+Check the bot's latency:
+- Shows response time in milliseconds
+- Connection status verification
+
+#### /help [command]
+Display help information:
+- List all available commands by category
+- Detailed information for specific commands
+- Usage examples and parameter descriptions
+
+#### /info
+View bot statistics and information:
+- Server count and uptime
+- Command count and version
+- System performance metrics
 
 ## Output
-![](https://cdn.discordapp.com/attachments/1352113540843966494/1352113553443782718/image.png?ex=67dcd560&is=67db83e0&hm=cbb180354250432bc7c22b7ef6c2460f19a31fcdc5548f986f3de22cf2ef79a8&)
+![](https://cdn.discordapp.com/attachments/1352113540843966494/1352113553443782718/image.png?ex=67dcd560&is=67bb83e0&hm=cbb180354250432bc7c22b7ef6c2460f19a31fcdc5548f986f3de22cf2ef79a8&)
 
 ## Errors
 Here are some common errors you may encounter when using the Alt Checker Bot:
@@ -48,6 +139,14 @@ If you encounter any other errors, please refer to the [Contact](#contact) secti
 For any questions, feedback, or support, please contact the bot developers.
 
 [Discord](https://discord.com/users/569334038326804490)
+
+## Credits
+Alt Checker Bot is powered by several powerful APIs:
+
+- [Polsu API](https://polsu.xyz/) - The most advanced Minecraft API, providing alt detection and Bedwars statistics
+- [BWStats](https://bwstats.shivam.pro/) - Providing detailed Bedwars statistics and FKDR calculations
+- [Urchin](https://urchin.ws/) - Providing player verification and cheat detection data
+- [Lunar Eclipse Studio](https://docs.lunareclipse.studio/) - Providing high-quality Minecraft skin renders
 
 ---
 
